@@ -22,12 +22,6 @@ const DILABS_MATCHER_LINKS = {
     cta1External: true,
     cta2External: false
   },
-  m3: {
-    cta1Url: "https://autopilot.dilabs.ch",
-    cta2Url: "https://buy.stripe.com/bJe9AT04r3IRbK6exm3Je00",
-    cta1External: true,
-    cta2External: true
-  },
   m4: {
     cta1Url: "https://dilabs.gumroad.com",
     cta2Url: "#bundles",
