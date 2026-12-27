@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Search & AI discovery
+Sitemap: https://dilabs.ch/sitemap.xml
