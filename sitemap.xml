@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dilabs.ch/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dilabs.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dilabs.ch/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://dilabs.ch/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://dilabs.ch/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it-CH" href="https://dilabs.ch/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dilabs.ch/?lang=es"/>
+  </url>
+  <url>
+    <loc>https://dilabs.ch/impressum</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://dilabs.ch/privacy</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://dilabs.ch/terms</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://dilabs.ch/refund</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+</urlset>
